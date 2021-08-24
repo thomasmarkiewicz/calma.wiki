@@ -23,3 +23,7 @@ To add or update a store, create a new issue and include text that describes thi
   }
 ```
 Don't worry about the `id` field if it's a new store but include it if it is an update to existing store.
+
+To get the `lat` and `lon` fields, search for the store in Google maps, zoom in on the location, and right-click on the marker - a menu pops up showing you both the lat and lon.
+
+
